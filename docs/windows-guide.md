@@ -3,7 +3,7 @@
 
 ## Windows 一键包（推荐）
 
-[下载完整一键包 ZIP](https://github.com/0xMulight/clip-workbench/releases/download/v0.3.1/clip-workbench-windows-x64.zip) · [Release 与 SHA256](https://github.com/0xMulight/clip-workbench/releases/tag/v0.3.1)
+[下载完整一键包 ZIP](https://github.com/HeyMulight/clip-workbench/releases/download/v0.3.1/clip-workbench-windows-x64.zip) · [Release 与 SHA256](https://github.com/HeyMulight/clip-workbench/releases/tag/v0.3.1)
 
 1. 下载后右键 ZIP →「全部解压」，建议放在桌面或文档目录，不要直接在 ZIP 预览里双击。
 2. 进入解压后的文件夹，双击 **`启动沐光切片.bat`**。

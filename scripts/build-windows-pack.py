@@ -152,10 +152,10 @@ def main():
             if path.is_file():
                 manifest["files_sha256"][path.relative_to(stage).as_posix()] = sha256(path)
         (stage / "COMPONENTS.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        (stage / "SOURCE-COMMIT.txt").write_text(f"https://github.com/0xMulight/clip-workbench/commit/{commit}\n", encoding="utf-8")
+        (stage / "SOURCE-COMMIT.txt").write_text(f"https://github.com/HeyMulight/clip-workbench/commit/{commit}\n", encoding="utf-8")
         source_notes = f"""Sources, licenses and build information / 组件来源和许可
 
-Application: https://github.com/0xMulight/clip-workbench/tree/{commit}
+Application: https://github.com/HeyMulight/clip-workbench/tree/{commit}
 Package version: {args.version}; application commit: {commit}
 Application MIT source is included (app.py, static, docs/clip.js, examples).
 No upstream binary has been modified. Python, FFmpeg and yt-dlp remain separate components.
