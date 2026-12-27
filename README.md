@@ -2,7 +2,11 @@
 
 按亮点配方把视频切成短片段，并自动拼成一条。打开网页就能用，无需安装 Python 或 FFmpeg。
 
-**网页版：** [https://0xMulight.github.io/clip-workbench/](https://0xMulight.github.io/clip-workbench/)
+**[打开网页剪辑台](https://heymulight.com/clip-workbench/)**
+
+[![Mulight Clips · Timecodes / cuts / highlights](.github/overview.svg)](https://heymulight.com/clip-workbench/)
+
+**先试一次**　选一段超过 40 秒的自有视频。分两行填 00:03-00:09 和 00:20-00:26，点「开始剪辑并拼接」，对比两个片段和合成结果。
 
 公开网页的源码在 `docs/` 目录，由 GitHub Pages 从 `main` 分支的这个目录发布。
 
@@ -31,7 +35,7 @@
 
 ### Windows 一键包（推荐，Windows 10/11 x64）
 
-**[下载 Windows 一键包 ZIP](https://github.com/0xMulight/clip-workbench/releases/download/v0.3.1/clip-workbench-windows-x64.zip)** · [Release 说明与 SHA256](https://github.com/0xMulight/clip-workbench/releases/tag/v0.3.1)
+**[下载 Windows 一键包 ZIP](https://github.com/HeyMulight/clip-workbench/releases/download/v0.3.1/clip-workbench-windows-x64.zip)** · [Release 说明与 SHA256](https://github.com/HeyMulight/clip-workbench/releases/tag/v0.3.1)
 
 1. 下载后右键 ZIP →「全部解压」，不要在压缩包预览里运行。
 2. 打开解压后的文件夹，双击 **`启动沐光切片.bat`**。
@@ -87,3 +91,7 @@ python3 scripts/test-windows-pack.py dist/clip-workbench-windows-x64.zip
 包内含 Python 3.13.17（PSF）、yt-dlp 2026.10.26（纯 Python wheel，Unlicense）及 Gyan FFmpeg/ffprobe 9.0.2 essentials（GPLv3），
 各自许可、上游 README、源码与构建链接、组件及逐文件校验清单在包内 `LICENSES/`、`SOURCES.txt`、`COMPONENTS.json`。
 源码/模板以 `SOURCE-COMMIT.txt` 中的提交为准，可能先于维护者合并 PR 发布。
+
+---
+
+**相关作品**　[50 个音效](https://github.com/HeyMulight/50-sfx-studio) · [2D 人偶](https://github.com/HeyMulight/ai-puppet-studio)
